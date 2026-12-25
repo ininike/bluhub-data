@@ -1,0 +1,74 @@
+{
+  "teams": [
+    {
+      "id": "payment-pro",
+      "name": "Payment Pro",
+      "owns": "Collections, payouts, transfers, and transaction settlement workflows across all payment rails.",
+      "channel": "#team-payment-pro",
+      "contacts": [
+        {
+          "name": "Adaeze Okafor",
+          "role": "Engineering Lead",
+          "handle": "@adaeze.o"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "omni-pro",
+      "name": "Omni Pro",
+      "owns": "POS terminal fleet, device provisioning, merchant onboarding, and in-person terminal payments.",
+      "channel": "#team-omni-pro",
+      "contacts": [
+        {
+          "name": "Tunde Adeyemi",
+          "role": "Engineering Lead",
+          "handle": "@tunde.a"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "card-team",
+      "name": "Card Team",
+      "owns": "Card issuing, tokenisation, authorisation flows, chargeback handling, and card scheme integrations.",
+      "channel": "#team-card",
+      "contacts": [
+        {
+          "name": "Chidinma Eze",
+          "role": "Engineering Lead",
+          "handle": "@chidinma.e"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "trust-pro",
+      "name": "Trust Pro",
+      "owns": "Identity verification, KYC/KYB checks, BVN/NIN lookups, and automated risk screening services.",
+      "channel": "#team-trust-pro",
+      "contacts": [
+        {
+          "name": "Emeka Nwosu",
+          "role": "Engineering Lead",
+          "handle": "@emeka.n"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "bank-pro",
+      "name": "Bank Pro",
+      "owns": "Core banking integrations, virtual accounts, wallets, ledgers, and account reconciliation pipelines.",
+      "channel": "#team-bank-pro",
+      "contacts": [
+        {
+          "name": "Zainab Bello",
+          "role": "Engineering Lead",
+          "handle": "@zainab.b"
+        }
+      ],
+      "lastVerified": "2026-12-24"
+    }
+  ]
+}
