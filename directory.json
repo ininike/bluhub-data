@@ -1,18 +1,32 @@
 {
   "teams": [
     {
+      "id": "trust-pro",
+      "name": "Trust Pro",
+      "owns": "Identity verification, KYC/KYB checks, BVN/NIN lookups, and automated risk screening services.",
+      "channel": "#monitech-trustpro",
+      "contacts": [
+        {
+          "name": "Mahphouz",
+          "role": "Product Manager",
+          "handle": "@Maphouz"
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "payment-pro",
       "name": "Payment Pro",
       "owns": "Collections, payouts, transfers, and transaction settlement workflows across all payment rails.",
       "channel": "#team-payment-pro",
       "contacts": [
         {
-          "name": "Adaeze Okafor",
-          "role": "Engineering Lead",
-          "handle": "@adaeze.o"
+          "name": "Farida",
+          "role": "Product Manager (PM)",
+          "handle": "@Farida"
         }
       ],
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "omni-pro",
@@ -21,12 +35,12 @@
       "channel": "#team-omni-pro",
       "contacts": [
         {
-          "name": "Tunde Adeyemi",
-          "role": "Engineering Lead",
-          "handle": "@tunde.a"
+          "name": "Segun",
+          "role": "QA",
+          "handle": "@Segun Ayanloye"
         }
       ],
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "card-team",
@@ -35,26 +49,12 @@
       "channel": "#team-card",
       "contacts": [
         {
-          "name": "Chidinma Eze",
-          "role": "Engineering Lead",
-          "handle": "@chidinma.e"
+          "name": "Elijah",
+          "role": "PM",
+          "handle": "@Elijah Idowu"
         }
       ],
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "trust-pro",
-      "name": "Trust Pro",
-      "owns": "Identity verification, KYC/KYB checks, BVN/NIN lookups, and automated risk screening services.",
-      "channel": "#team-trust-pro",
-      "contacts": [
-        {
-          "name": "Emeka Nwosu",
-          "role": "Engineering Lead",
-          "handle": "@emeka.n"
-        }
-      ],
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "bank-pro",
@@ -63,12 +63,166 @@
       "channel": "#team-bank-pro",
       "contacts": [
         {
-          "name": "Zainab Bello",
-          "role": "Engineering Lead",
-          "handle": "@zainab.b"
+          "name": "Esther",
+          "role": "PM",
+          "handle": "@Esther O. Oke"
         }
       ],
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-30"
+    }
+  ],
+  "services": [
+    {
+      "id": "bvn-verification-with-image",
+      "name": "BVN Verification (BVN with image)",
+      "team": "trust-pro",
+      "description": "Verifies a Bank Verification Number and returns the associated identity profile with photo.",
+      "repo": "https://github.com/example-org/bvn-verification-image",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/bvn-image"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/bvn-image"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/bvn-image",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "nin-verification",
+      "name": "NIN Verification",
+      "team": "trust-pro",
+      "description": "Validates a National Identification Number against identity records.",
+      "repo": "https://github.com/example-org/nin-verification",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/nin"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/nin"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/nin",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "sms",
+      "name": "SMS",
+      "team": "trust-pro",
+      "description": "Handles transactional SMS delivery for OTPs and verification notifications.",
+      "repo": "https://github.com/example-org/sms-service",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/sms"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/sms"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/sms",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "bank-account-verification",
+      "name": "Bank Account Verification",
+      "team": "trust-pro",
+      "description": "Resolves and verifies bank account numbers and account holder names.",
+      "repo": "https://github.com/example-org/bank-account-verification",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/bank-account"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/bank-account"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/bank-account",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "nin-face-match",
+      "name": "NIN Face Match",
+      "team": "trust-pro",
+      "description": "Compares a submitted selfie against the photo linked to a user's NIN record.",
+      "repo": "https://github.com/example-org/nin-face-match",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/nin-face-match"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/nin-face-match"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/nin-face-match",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "bvn-verification",
+      "name": "BVN Verification",
+      "team": "trust-pro",
+      "description": "Validates a Bank Verification Number and returns core identity details.",
+      "repo": "https://github.com/example-org/bvn-verification",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/bvn"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/bvn"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/bvn",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "liveness-check",
+      "name": "Liveness Check",
+      "team": "trust-pro",
+      "description": "Confirms a live human presence during biometric verification and onboarding.",
+      "repo": "https://github.com/example-org/liveness-check",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/liveness"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/liveness"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/liveness",
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "id": "phone-number-verification",
+      "name": "Phone number verification",
+      "team": "trust-pro",
+      "description": "Verifies phone number ownership and line metadata for identity checks.",
+      "repo": "https://github.com/example-org/phone-verification",
+      "environments": [
+        {
+          "name": "staging",
+          "url": "https://staging.example.internal/trust-pro/phone"
+        },
+        {
+          "name": "production",
+          "url": "https://api.example.internal/trust-pro/phone"
+        }
+      ],
+      "docs": "https://wiki.example.internal/trust-pro/phone",
+      "lastVerified": "2026-12-30"
     }
   ]
 }
