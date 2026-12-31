@@ -22,7 +22,7 @@
       "contacts": [
         {
           "name": "Farida",
-          "role": "Product Manager (PM)",
+          "role": "Product Manager",
           "handle": "@Farida"
         }
       ],
@@ -36,7 +36,7 @@
       "contacts": [
         {
           "name": "Segun",
-          "role": "QA",
+          "role": "QA Engineer",
           "handle": "@Segun Ayanloye"
         }
       ],
@@ -64,7 +64,7 @@
       "contacts": [
         {
           "name": "Esther",
-          "role": "PM",
+          "role": "Product Manager",
           "handle": "@Esther O. Oke"
         }
       ],
